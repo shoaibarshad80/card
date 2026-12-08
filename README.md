@@ -1,5 +1,7 @@
 # Employee ID Card Maker
 
+![Language](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![Platform](https://img.shields.io/badge/platform-Web-24292F?logo=project&logoColor=white) [![Live Demo](https://img.shields.io/badge/Live_Demo-visit-2EA44F?logo=vercel&logoColor=white)](https://mrprofessinals.vercel.app) ![Stars](https://img.shields.io/github/stars/shoaibarshad80/card?style=social) ![Last%20Commit](https://img.shields.io/github/last-commit/shoaibarshad80/card/main?label=last%20commit)
+
 > A single-page browser tool for designing and printing employee ID cards - no backend, no accounts.
 
 ## Overview
@@ -39,3 +41,9 @@ HTML - CSS - Vanilla JavaScript - html2canvas
 ## Author
 
 **Shoaib Arshad** - [GitHub](https://github.com/shoaibarshad80) - [Portfolio](https://shoaibarshad-seven.vercel.app)
+
+---
+
+⭐ **Found this project useful? Give it a star — it really helps!**
+
+Connect: [GitHub](https://github.com/shoaibarshad80) · [Portfolio](https://shoaibarshad-seven.vercel.app) · [LinkedIn](https://linkedin.com/in/shoaib-arshad-24200339b)
